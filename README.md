@@ -1,4 +1,4 @@
-# Drafts Creative Writing Fine-Tune
+<h1 align="center">Creative Writing Fine-Tune: Llama3.0 </h1>
 
 This project contains a Colab-oriented notebook for fine-tuning Llama 3 8B to produce grounded, physically plausible creative writing. It uses [Unsloth](https://unsloth.ai/) and LoRA to train on the synthetic [Creative-Writing-High-Quality-1300x](https://huggingface.co/datasets/Crownelius/Creative-Writing-High-Quality-1300x) dataset. The model is available on HuggingFace: https://huggingface.co/mimran8971/llama-3-crownelius-writing.
 
